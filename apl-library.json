@@ -1,20 +1,20 @@
 {
-  "name": "spreg",
-  "package": "spreg",
-  "version": "1.0.0",
-  "title": "مكتبة spreg — مكتبة spreg للغة APL للغة APL",
-  "description": "مكتبة spreg للغة APL. كلمات عربية للغة APL تلف حزمة spreg.",
-  "entry": "spreg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spreg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spreg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spreg"
+ "name": "spreg",
+ "package": "spreg",
+ "version": "1.0.0",
+ "title": "مكتبة spreg للغة APL",
+ "description": "مكتبة spreg للغة APL. كلمات عربية للغة APL تلف حزمة spreg.",
+ "entry": "spreg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spreg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spreg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spreg"
 }
